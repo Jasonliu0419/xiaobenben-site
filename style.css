@@ -1,0 +1,5 @@
+:root{color-scheme:light dark;--bg:light-dark(#ebe1f6,#2b2a44);--card:light-dark(#fbf8ff,#393758);--ink:light-dark(#353556,#f1eafc);--mut:light-dark(#66608a,#bdb7dd);--line:light-dark(#3a3a50,#191829);--gold:#f6be3b}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.75 "PingFang TC","Noto Sans TC",system-ui,sans-serif}
+main{max-width:680px;margin:0 auto;padding:40px 20px 72px}header{display:flex;align-items:center;gap:16px;margin-bottom:28px}header img{width:72px;height:72px;image-rendering:pixelated;box-shadow:0 -3px 0 var(--line),0 3px 0 var(--line),-3px 0 0 var(--line),3px 0 0 var(--line)}
+h1{font-size:30px;line-height:1.2;margin:0}h2{font-size:20px;margin:34px 0 8px}p,ul{margin:0 0 14px}ul{padding-left:1.3em}a{color:inherit;text-underline-offset:4px}small{color:var(--mut)}
+.card{background:var(--card);padding:18px 20px;box-shadow:0 -2px 0 var(--line),0 2px 0 var(--line),-2px 0 0 var(--line),2px 0 0 var(--line);margin:0 2px 18px}.card h2{margin-top:0}
